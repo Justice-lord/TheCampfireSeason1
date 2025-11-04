@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_quartz_vanilla_deposit",
+    "config": {
+        "material": "quartz",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 55,
+        "size": 14,
+        "minYLevel": 0,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

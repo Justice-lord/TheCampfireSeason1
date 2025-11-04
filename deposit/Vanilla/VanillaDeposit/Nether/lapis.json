@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_lapis_vanilla_deposit",
+    "config": {
+        "material": "lapis",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 25,
+        "size": 14,
+        "minYLevel": -64,
+        "maxYLevel": 126,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

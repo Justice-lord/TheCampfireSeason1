@@ -1,0 +1,17 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_end",
+    "registryName":"vanilla_end_diamond_vanilla_deposit",
+    "config": {
+        "material": "diamond",
+        "fillerTypes": [
+            "end_stone"
+        ],
+        "chance": 25,
+        "size": 16,
+        "minYLevel": -64,
+        "maxYLevel": 15,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

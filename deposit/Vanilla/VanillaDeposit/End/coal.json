@@ -1,0 +1,17 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_end",
+    "registryName":"vanilla_end_coal_vanilla_deposit",
+    "config": {
+        "material": "coal",
+        "fillerTypes": [
+            "end_stone"
+        ],
+        "chance": 25,
+        "size": 16,
+        "minYLevel": 0,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

@@ -1,0 +1,213 @@
+ChangeLog:
+
+	Adjusting Emendatus Enigmatica ore generation:
+
+Removed SphereDeposits from the generation by removing the SphereDeposit folder from <TheCampfire Season 1/config/emendatusenigmatica/deposit/Vanilla/>
+
+	*This was causing ore generated at about y level 30 to 0 to basically replace stone. This also 	stops blocks of materials like Iron Redstone and Coal from generating Naturally.*
+
+Adjusted spawn chances for almost every vanilla ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Coal
+			"chance" changed from 85 -> 45
+		Copper
+			"chance" changed from 65 -> 25
+		Diamond
+			"chance" changed from 35 -> 5
+		Emerald
+			"chance" changed from 45 -> 10
+		Gold
+			"chance" changed from 25 -> 10
+		Iron
+			"chance" changed from 65 -> 25
+		Lapis
+			"chance" changed from 65 -> 15
+		Quartz
+			"chance" changed from 15 -> 2
+		Redstone
+			"chance" changed from 45 -> 15
+
+	Nether-
+ 		Coal
+			"chance" changed from 85 -> 35
+ 		Copper
+			"chance" changed from 65 -> 35
+ 		Diamond
+			"chance" changed from 35 -> 15
+ 		Emerald
+			"chance" changed from 45 -> 20
+ 		Gold
+			"chance" changed from 25 -> 20
+ 		Iron
+			"chance" changed from 65 -> 35
+ 		Lapis
+			"chance" changed from 65 -> 25
+ 		Quartz
+			"chance" changed from 75 -> 55
+ 		Redstone
+			"chance" changed from 45 -> 25
+
+	End-
+ 		Coal
+			"chance" changed from 95 -> 25
+ 		Copper
+			"chance" changed from 65 -> 25
+ 		Diamond
+			"chance" changed from 55 -> 25
+ 		Emerald
+			"chance" changed from 65 -> 25
+ 		Gold
+			"chance" changed from 55 -> 35
+ 		Iron
+			"chance" changed from 85 -> 25
+ 		Lapis
+			"chance" changed from 75 -> 35
+ 		Quartz
+			"chance" changed from 65 -> 10
+ 		Redstone
+			"chance" changed from 75 -> 35
+
+Adjusted spawn chances for almost every Thermal ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Apatite
+			"chance" changed from 65 -> 25
+		Cinnabar
+			"chance" changed from 65 -> 25
+		Nickel
+			"chance" changed from 35 -> 25
+		Niter
+			"chance" changed from 65 -> 15
+		Silver
+			"chance" changed from 35 -> 10
+
+	Nether-
+ 		Apatite
+			"chance" changed from 75 -> 35
+ 		Cinnabar
+			"chance" changed from 75 -> 35
+ 		Nickel
+			"chance" changed from 85 -> 35
+ 		Niter
+			"chance" changed from 75 -> 30
+ 		Silver
+			"chance" changed from 85 -> 20
+
+	End-
+ 		Apatite
+			"chance" changed from 55 -> 25
+ 		Cinnabar
+			"chance" changed from 60 -> 25
+ 		Nickel
+			"chance" changed from 75 -> 35
+ 		Niter
+			"chance" changed from 60 -> 20
+ 		Silver
+			"chance" changed from 75 -> 35
+
+Adjusted spawn chances for almost every Powah ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Uraninite
+			"chance" changed from 45 -> 15
+
+	Nether-
+ 		Uraninite
+ 			"chance" changed from 75 -> 25
+
+	End-
+ 		Uraninite
+ 			"chance" changed from 85 -> 40
+
+Adjusted spawn chances for almost every Mekanism ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Fluorite
+			"chance" changed from 65 -> 20
+		Lead
+			"chance" changed from 50 -> 10
+		Osmium
+			"chance" changed from 65 -> 35
+		Sulfur
+			"chance" changed from 75 -> 20
+		Tin
+			"chance" changed from 65 -> 35
+		Uranium
+			"chance" changed from 45 -> 15
+
+	Nether-
+ 		Fluorite
+ 			"chance" changed from 85 -> 30
+ 		Lead
+ 			"chance" changed from 60 -> 20
+ 		Osmium
+ 			"chance" changed from 85 -> 35
+ 		Sulfur
+ 			"chance" changed from 95 -> 30
+ 		Tin
+ 			"chance" changed from 85 -> 35
+ 		Uranium
+ 			"chance" changed from 55 -> 25
+
+	End-
+ 		Fluorite
+ 			"chance" changed from 65 -> 25
+ 		Lead
+ 			"chance" changed from 85 -> 35
+ 		Osmium
+ 			"chance" changed from 85 -> 35
+ 		Sulfur
+ 			"chance" changed from 65 -> 20
+ 		Tin
+ 			"chance" changed from 85 -> 35
+ 		Uranium
+ 			"chance" changed from 85 -> 40
+
+Adjusted spawn chances for almost every Immersive ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Aluminum
+			"chance" changed from 80 -> 35
+
+	Nether-
+ 		Aluminum
+ 			"chance" changed from 90 -> 35
+
+	End-
+ 		Aluminum
+ 			"chance" changed from 95 -> 35
+
+Adjusted spawn chances for almost every Create ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Zinc
+			"chance" changed from 65 -> 35
+
+	Nether-
+ 		Zinc
+ 			"chance" changed from 70 -> 35
+
+	End- 		
+		Zinc
+ 			"chance" changed from 75 -> 35
+
+Adjusted spawn chances for almost every AE2 ore to reduce the overabundance of ore in the world.
+
+	Overworld-
+		Certus
+			"chance" changed from 65 -> 20
+		Fluix
+			"chance" changed from 65 -> 10
+
+	Nether-
+ 		Certus
+ 			"chance" changed from 70 -> 30
+ 		Fluix
+ 			"chance" changed from 70 -> 20
+
+	End-
+ 		Certus
+ 			"chance" changed from 75 -> 40
+ 		Fluix
+ 			"chance" changed from 75 -> 30

@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_the_nether_cinnabar_vanilla_deposit",
+    "config": {
+        "material": "cinnabar",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 35,
+        "size": 14,
+        "minYLevel": 0,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

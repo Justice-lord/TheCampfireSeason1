@@ -1,0 +1,17 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_end",
+    "registryName":"vanilla_the_end_uranium_vanilla_deposit",
+    "config": {
+        "material": "uranium",
+        "fillerTypes": [
+            "end_stone"
+        ],
+        "chance": 40,
+        "size": 8,
+        "minYLevel": 0,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

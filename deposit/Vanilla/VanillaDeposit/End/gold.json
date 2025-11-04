@@ -1,0 +1,17 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_end",
+    "registryName":"vanilla_end_gold_vanilla_deposit",
+    "config": {
+        "material": "gold",
+        "fillerTypes": [
+            "end_stone"
+        ],
+        "chance": 35,
+        "size": 16,
+        "minYLevel": -24,
+        "maxYLevel": 56,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_emerald_vanilla_deposit",
+    "config": {
+        "material": "emerald",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 20,
+        "size": 14,
+        "minYLevel": 56,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

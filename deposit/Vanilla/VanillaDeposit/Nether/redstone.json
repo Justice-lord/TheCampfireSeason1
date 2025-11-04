@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_redstone_vanilla_deposit",
+    "config": {
+        "material": "redstone",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 25,
+        "size": 8,
+        "minYLevel": 0,
+        "maxYLevel": 256,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_end",
+    "registryName":"vanilla_end_lapis_vanilla_deposit",
+    "config": {
+        "material": "lapis",
+        "fillerTypes": [
+            "end_stone"
+        ],
+        "chance": 35,
+        "size": 16,
+        "minYLevel": -64,
+        "maxYLevel": 126,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

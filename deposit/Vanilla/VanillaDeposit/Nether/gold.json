@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_gold_vanilla_deposit",
+    "config": {
+        "material": "gold",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 20,
+        "size": 14,
+        "minYLevel": -24,
+        "maxYLevel": 56,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "type": "emendatusenigmatica:vanilla_deposit",
+    "dimension": "minecraft:the_nether",
+    "registryName":"vanilla_nether_diamond_vanilla_deposit",
+    "config": {
+        "material": "diamond",
+        "fillerTypes": [
+            "netherrack",
+            "blackstone",
+            "basalt",
+            "scorchia",
+            "blue_netherrack"
+        ],
+        "chance": 15,
+        "size": 14,
+        "minYLevel": -64,
+        "maxYLevel": 15,
+        "placement": "uniform",
+        "rarity": "common"
+    }
+}
